@@ -1,3 +1,6 @@
+
+[index.html](https://github.com/user-attachments/files/31618484/index.html)
+[index.html](https://github.com/user-attachments/files/31618486/index.html)
 Welcome to the Arush-Batabyal wiki!
 Born on= 2011, 20th april
 
