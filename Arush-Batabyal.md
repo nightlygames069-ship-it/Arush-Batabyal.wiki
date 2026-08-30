@@ -6,8 +6,8 @@ Arush Batabyal
 ⚽ Youth Footballer • Striker
 Kids Football Academia (Paragon Math Club)
 Age: 15
-Born: 2011
-Football: Multiple awards & tournament participation
+Born: 2011,20th april,
+Football: Multiple awards & tournament participation,
 Athletics: Young athlete
 Location: Khardah, West Bengal
 School: St. Augustin School
